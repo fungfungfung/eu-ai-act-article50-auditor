@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU AI Act Article 50 Compliance Audit Output",
+  "description": "Structured Article 50 transparency compliance audit results per audited website URL.",
+  "type": "object",
+  "properties": {
+    "auditResults": {
+      "type": "string",
+      "title": "Compliance Audit Results (JSON)",
+      "description": "Dataset containing compliance scores, grades, detected AI chatbots, synthetic media embeds, Privacy Policy Fallacy flags, and Article 50 remediation findings.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?format=json"
+    },
+    "auditTable": {
+      "type": "string",
+      "title": "Compliance Audit Summary (CSV)",
+      "description": "Downloadable CSV table of compliance scores and detected AI technologies for agency reporting.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?format=csv"
+    }
+  }
+}
