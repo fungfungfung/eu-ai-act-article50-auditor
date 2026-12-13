@@ -1,0 +1,63 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "EU AI Act Article 50 Audit Summary",
+      "transformation": {
+        "fields": [
+          "url",
+          "status",
+          "compliance_score",
+          "grade",
+          "risk_level",
+          "ai_chatbots_detected",
+          "synthetic_media_tools_detected",
+          "privacy_policy_fallacy",
+          "findings_count"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "compliance_score": {
+            "label": "Score (0-100)",
+            "format": "number"
+          },
+          "grade": {
+            "label": "Grade",
+            "format": "text"
+          },
+          "risk_level": {
+            "label": "Risk Level",
+            "format": "text"
+          },
+          "ai_chatbots_detected": {
+            "label": "AI Chatbots",
+            "format": "array"
+          },
+          "synthetic_media_tools_detected": {
+            "label": "Synthetic Media Tools",
+            "format": "array"
+          },
+          "privacy_policy_fallacy": {
+            "label": "Privacy Policy Fallacy",
+            "format": "boolean"
+          },
+          "findings_count": {
+            "label": "Issues Found",
+            "format": "number"
+          }
+        }
+      }
+    }
+  }
+}

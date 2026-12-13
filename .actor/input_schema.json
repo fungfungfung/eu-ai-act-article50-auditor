@@ -1,0 +1,50 @@
+{
+  "title": "EU AI Act Article 50 Website Compliance Auditor Input",
+  "description": "Audit one or more website URLs for EU AI Act Article 50 transparency obligations (AI chatbots, synthetic content markings, deepfakes, and emotion recognition). Optimized for both bulk compliance agencies and AI Agents via MCP.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": {
+      "title": "Single Website URL (MCP Friendly)",
+      "type": "string",
+      "description": "A single website URL to audit (e.g., https://example.com). Ideal for quick AI Agent / MCP tool calls. If both 'url' and 'urls' are provided, all unique URLs are audited.",
+      "editor": "textfield",
+      "prefill": "https://example.com"
+    },
+    "urls": {
+      "title": "Bulk Website URLs",
+      "type": "array",
+      "description": "List of website URLs to audit in a single batch run (e.g., client domains for agency compliance screening).",
+      "editor": "stringList",
+      "default": []
+    },
+    "checkPolicyPages": {
+      "title": "Check Linked Privacy / AI Policy Pages",
+      "type": "boolean",
+      "description": "Also inspect linked Privacy Policy, Terms, or AI Disclosure pages to detect the 'Privacy Policy Fallacy' (hiding AI disclosures in legal pages instead of at point of interaction).",
+      "default": true
+    },
+    "compactOutput": {
+      "title": "Compact MCP Output (Low Token)",
+      "type": "boolean",
+      "description": "Return a concise, low-token JSON report optimized for LLM / MCP agent context windows. Set to false for full raw evidence snippets.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrent Requests",
+      "type": "integer",
+      "description": "Number of websites to audit concurrently.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutSeconds": {
+      "title": "Request Timeout (Seconds)",
+      "type": "integer",
+      "description": "HTTP request timeout per page in seconds.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 60
+    }
+  }
+}
