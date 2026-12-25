@@ -1,6 +1,6 @@
 {
   "title": "EU AI Act Article 50 Website Compliance Auditor Input",
-  "description": "Audit one or more website URLs for EU AI Act Article 50 transparency obligations (AI chatbots, synthetic content markings, deepfakes, and emotion recognition). Optimized for both bulk compliance agencies and AI Agents via MCP.",
+  "description": "Apify Free Plan includes $5/month credit (= 250 free URL audits at $0.02/URL) — click Start right now on the prefilled demo URL! Audit one or more website URLs for EU AI Act Article 50 transparency obligations (AI chatbots, synthetic content markings, deepfakes, and emotion recognition). Optimized for both bulk compliance agencies and AI Agents via MCP.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -9,7 +9,7 @@
       "type": "string",
       "description": "A single website URL to audit (e.g., https://example.com). Ideal for quick AI Agent / MCP tool calls. If both 'url' and 'urls' are provided, all unique URLs are audited.",
       "editor": "textfield",
-      "prefill": "https://example.com"
+      "prefill": "https://www.intercom.com"
     },
     "urls": {
       "title": "Bulk Website URLs",

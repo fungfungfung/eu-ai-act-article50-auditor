@@ -1,5 +1,7 @@
 # EU AI Act Article 50 Website Compliance Auditor (MCP Ready)
 
+> **Quick Start ($0 to try):** Apify Free accounts include **$5/month free credit** (~250 free URL audits at $0.02/URL). Click **Start** with the prefilled demo URL (`https://www.intercom.com`) for a full JSON report in ~5 seconds, or try our instant browser checker at https://eu-compliance-suite-api-w9d7.vercel.app/eu-ai-act-checker.
+
 Automatically audit any website—or bulk list of client domains—for **EU AI Act Article 50 transparency and disclosure compliance** (enforced since **August 2, 2026**, with the machine-readable marking grace period ended **December 2, 2026**).
 
 Non-compliance with Article 50 carries administrative fines of up to **€15 million or 3% of total worldwide annual turnover** (Article 99(4)).
